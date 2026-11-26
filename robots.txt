@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://superjump.com.kg/sitemap.xml
